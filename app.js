@@ -9,11 +9,11 @@ app.get('/', (req, res) => {
 })
 
 app.get('/home', (req, res) => {
-    res.sendFile(__dirname + '/home.html')
+    res.sendFile('home.html', { root: __dirname })
 })
 
 app.get('/about', (req, res) => {
-    res.sendFile(__dirname + '/about.html')
+    res.sendFile('about.html', { root: __dirname })
 })
 
 app.listen(port, () => {
