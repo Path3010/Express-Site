@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" role="img" aria-labelledby="title">
+  <title id="title">Abstract blue landscape</title>
+  <rect width="480" height="240" rx="20" fill="#e8f3ff"/>
+  <circle cx="365" cy="72" r="32" fill="#f4bd50"/>
+  <path d="M0 190 120 82l112 108 76-72 172 122H0Z" fill="#65a9d6"/>
+  <path d="m0 215 142-87 97 87 92-70 149 95H0Z" fill="#3477aa"/>
+</svg>
